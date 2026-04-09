@@ -1,6 +1,5 @@
-# Portfolio_website
+# 🌐 Portfolio_website
 My personal portfolio website
-# 🌐 Portfolio Website (Single Page)
 
 ## Problem Statement
 Developers need a simple and effective way to present their skills, projects, and contact information online without complex setup.
@@ -21,4 +20,4 @@ This project is a single-page portfolio website built using HTML, CSS, and JavaS
 - JavaScript
 
 ## Live Demo
-(Add your GitHub Pages link here)
+[View My git hub here](https://vedantnaik06.github.io/Portfolio_website/)
